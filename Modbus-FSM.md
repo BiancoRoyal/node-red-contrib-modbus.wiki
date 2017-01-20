@@ -1,0 +1,7 @@
+# Sending directly FMS connection node
+
+![FSM sending without a queue](https://github.com/biancode/node-red-contrib-modbus/blob/master/extras/stateMachineDirectV01122.png)
+
+# Sending via queue FMS connection node
+
+![FSM queuedíng](https://github.com/biancode/node-red-contrib-modbus/blob/master/extras/stateMachineV01122.png)
