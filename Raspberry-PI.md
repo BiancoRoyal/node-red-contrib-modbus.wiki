@@ -33,3 +33,15 @@
 `sudo npm install -g node-red-contrib-modbus --unsafe-perm --build-from-source`
 
 `sudo npm install -g node-red-node-data-generator --unsafe-perm --build-from-source`
+
+## Attention
+
+The installation takes a long time on my PI one - so be patiant ;)
+
+# Tested on
+
+Node-RED version: v0.16.1
+
+Node.js  version: v6.9.2
+
+Linux 4.1.19+ arm LE - armv6l GNU/Linux
