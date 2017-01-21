@@ -10,7 +10,7 @@
 
 `sudo reboot`
 
-`node -v`
+`node -v` (should show 4.7.2)
 
 # Node 6.9 LTS
 
@@ -24,7 +24,7 @@
 
 `sudo reboot`
 
-`node -v`
+`node -v` (should show 6.9.2)
 
 # Node-RED test environment
 
