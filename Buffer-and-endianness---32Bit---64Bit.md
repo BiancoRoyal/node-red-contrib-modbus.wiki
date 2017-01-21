@@ -8,4 +8,127 @@ Use the second output _msg.payload.buffer_ object to convert the responding buff
 
 Tested with the JS Buffer to extract and swap the buffer as you need your data.
 
-[{"id":"1bedf4b7.7fbc9b","type":"modbus-read","z":"849ecf81.3ac91","name":"Automatic Read FC3","showStatusActivities":false,"unitid":"","dataType":"HoldingRegister","adr":"200","quantity":"10","rate":"1","rateUnit":"s","server":"","x":190,"y":1680,"wires":[["5ba934bc.4d7aec"],["f0160b02.6d3878","34f2ef3a.17b59","e7d7b528.ca82e8","638203db.85006c"]]},{"id":"f0160b02.6d3878","type":"debug","z":"849ecf81.3ac91","name":"","active":false,"console":"false","complete":"true","x":390,"y":1720,"wires":[]},{"id":"34f2ef3a.17b59","type":"function","z":"849ecf81.3ac91","name":"extract buffer","func":"return [{ payload: msg.payload.buffer.readInt16LE(0,2)},\n{ payload: msg.payload.buffer.readInt16BE(0,2) }];","outputs":"2","noerr":0,"x":410,"y":1760,"wires":[["5cd727ab.845578"],["5cd727ab.845578"]]},{"id":"e7d7b528.ca82e8","type":"modbus-response","z":"849ecf81.3ac91","name":"","registerShowMax":20,"x":430,"y":1640,"wires":[]},{"id":"5ba934bc.4d7aec","type":"debug","z":"849ecf81.3ac91","name":"","active":false,"console":"false","complete":"false","x":410,"y":1600,"wires":[]},{"id":"5cd727ab.845578","type":"debug","z":"849ecf81.3ac91","name":"","active":false,"console":"false","complete":"false","x":590,"y":1760,"wires":[]},{"id":"638203db.85006c","type":"function","z":"849ecf81.3ac91","name":"swap buffer","func":"msg.payload.buffer.swap16()\nreturn { payload: msg.payload.buffer };","outputs":"1","noerr":0,"x":410,"y":1800,"wires":[["9ccefb76.6b2258"]]},{"id":"9ccefb76.6b2258","type":"debug","z":"849ecf81.3ac91","name":"","active":false,"console":"false","complete":"false","x":590,"y":1800,"wires":[]}]
+<pre>
+[
+    {
+        "id": "18ea8042.ed0f2",
+        "type": "modbus-read",
+        "z": "325a2317.7214fc",
+        "name": "Automatic Read FC3",
+        "showStatusActivities": false,
+        "unitid": "",
+        "dataType": "HoldingRegister",
+        "adr": "200",
+        "quantity": "10",
+        "rate": "1",
+        "rateUnit": "s",
+        "server": "",
+        "x": 250,
+        "y": 200,
+        "wires": [
+            [
+                "4842691f.156838"
+            ],
+            [
+                "78c57d11.312d94",
+                "7c3a39bf.40b348",
+                "33239b9c.7605b4",
+                "4d64be9f.20935"
+            ]
+        ]
+    },
+    {
+        "id": "78c57d11.312d94",
+        "type": "debug",
+        "z": "325a2317.7214fc",
+        "name": "",
+        "active": false,
+        "console": "false",
+        "complete": "true",
+        "x": 450,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "7c3a39bf.40b348",
+        "type": "function",
+        "z": "325a2317.7214fc",
+        "name": "extract buffer",
+        "func": "return [{ payload: msg.payload.buffer.readInt16LE(0,2)},\n{ payload: msg.payload.buffer.readInt16BE(0,2) }];",
+        "outputs": "2",
+        "noerr": 0,
+        "x": 470,
+        "y": 280,
+        "wires": [
+            [
+                "656af465.503b3c"
+            ],
+            [
+                "656af465.503b3c"
+            ]
+        ]
+    },
+    {
+        "id": "33239b9c.7605b4",
+        "type": "modbus-response",
+        "z": "325a2317.7214fc",
+        "name": "",
+        "registerShowMax": 20,
+        "x": 490,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "4842691f.156838",
+        "type": "debug",
+        "z": "325a2317.7214fc",
+        "name": "",
+        "active": false,
+        "console": "false",
+        "complete": "false",
+        "x": 470,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "656af465.503b3c",
+        "type": "debug",
+        "z": "325a2317.7214fc",
+        "name": "",
+        "active": false,
+        "console": "false",
+        "complete": "false",
+        "x": 650,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "4d64be9f.20935",
+        "type": "function",
+        "z": "325a2317.7214fc",
+        "name": "swap buffer",
+        "func": "msg.payload.buffer.swap16()\nreturn { payload: msg.payload.buffer };",
+        "outputs": "1",
+        "noerr": 0,
+        "x": 470,
+        "y": 320,
+        "wires": [
+            [
+                "6ed544fa.dcce3c"
+            ]
+        ]
+    },
+    {
+        "id": "6ed544fa.dcce3c",
+        "type": "debug",
+        "z": "325a2317.7214fc",
+        "name": "",
+        "active": false,
+        "console": "false",
+        "complete": "false",
+        "x": 650,
+        "y": 320,
+        "wires": []
+    }
+]
+</pre>
