@@ -36,3 +36,6 @@ see [Node-RED installation guide](https://nodered.org/docs/getting-started/insta
 
 `sudo npm install -g node-red-contrib-modbus --unsafe-perm --build-from-source`
 
+## Data Generator
+
+`sudo npm install -g node-red-node-data-generator --unsafe-perm --build-from-source`
