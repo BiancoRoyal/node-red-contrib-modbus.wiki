@@ -25,3 +25,11 @@
 `sudo reboot`
 
 `node -v`
+
+# Node-RED test environment
+
+`npm install -g node-red --unsafe-perm --build-from-source`
+
+`npm install -g node-red-contrib-modbus --unsafe-perm --build-from-source`
+
+`npm install -g node-red-node-data-generator --unsafe-perm --build-from-source`
