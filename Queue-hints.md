@@ -8,6 +8,10 @@ or
 
 ... if you have multiple events at the same time
 
+or 
+
+... on serial devices
+
 ### NO
 
 ... you want to send as fast as it works and you just read or write to a very fast device or gateway
