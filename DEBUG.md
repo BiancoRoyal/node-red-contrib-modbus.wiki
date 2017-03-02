@@ -1,0 +1,1 @@
+use `DEBUG=modbus-serial node-red` or `DEBUG=modbus-serial node-red -v` and you'll get more information
