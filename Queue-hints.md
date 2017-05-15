@@ -18,9 +18,9 @@ or
 
 or 
 
-... your device is able to do queueing
+... your device can do queueing
 
-If it is not ready to send while [FSM](https://github.com/biancode/node-red-contrib-modbus/wiki/Modbus-FSM) is waiting for the Modbus response, there will be an error 'Not Ready To Read' or 'Not Ready To Write'. Please, check if your device is fast enough to handle the amount of requests or use the queue.
+If it is not ready to send while [FSM](https://github.com/biancode/node-red-contrib-modbus/wiki/Modbus-FSM) is waiting for the Modbus response, there will be an error 'Not Ready To Read' or 'Not Ready To Write'. Please, check if your device is fast enough to handle some requests or use the queue.
 
 
 ### The queue command delay and what it does
