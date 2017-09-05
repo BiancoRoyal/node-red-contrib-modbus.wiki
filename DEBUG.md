@@ -8,7 +8,7 @@ or
 
 or
 
-`DEBUG= node_red_contrib_modbus,node_red_contrib_modbus:client,modbus-serial node-red -v`
+`DEBUG=node_red_contrib_modbus,node_red_contrib_modbus:client,modbus-serial node-red -v`
 
 **From Node-RED Repo**
 
@@ -20,6 +20,6 @@ or
 
 or
 
-`DEBUG= node_red_contrib_modbus,node_red_contrib_modbus:client,modbus-serial node red.js -v`
+`DEBUG=node_red_contrib_modbus,node_red_contrib_modbus:client,modbus-serial node red.js -v`
 
 and you'll get more information
