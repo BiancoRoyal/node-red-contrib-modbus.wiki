@@ -23,3 +23,28 @@ or
 `DEBUG=contribModbus:write*,contribModbus:core:client,modbus-serial node red.js -v`
 
 and you'll get more information
+
+## All options
+
+Debug will be activated by starting Node-RED with debug mode: 
+
+    DEBUG=contribModbus*,modbus-serial node-red -v
+
+    or
+
+    DEBUG=contribModbus:{option},contribModbus:{option},...
+
+## Options
+
+ * core
+    * core:client
+ * read
+ * write
+ * server
+ * response
+ * flex
+    * flex:getter
+    * flex:write
+    * flex:connector
+    * flex:server
+ * modbus-serial
