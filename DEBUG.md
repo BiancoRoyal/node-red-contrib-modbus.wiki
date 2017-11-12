@@ -1,3 +1,6 @@
+see [debug documentation](https://www.npmjs.com/package/debug)
+
+
 use
 
 `DEBUG=contribModbus* node-red -v`
