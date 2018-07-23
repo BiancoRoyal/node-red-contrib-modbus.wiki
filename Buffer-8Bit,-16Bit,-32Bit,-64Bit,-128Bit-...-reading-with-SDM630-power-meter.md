@@ -15,3 +15,12 @@ first 128Bit: `msg.payload.buffer.read...(0,16)`
 and so on ...
 
 Happy reading!
+
+2018-07 update
+--------------
+
+Looks like the buffer library has changed to remove the `buffer` field.  Now it works like this (using an optional async function):
+
+    let r = await client.readHoldingRegisters(3000, 4);
+    let value1 = r.payload.readFloatBE(0);
+    let value2 = r.payload.readFloatBE(2);
