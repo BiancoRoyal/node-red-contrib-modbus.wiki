@@ -51,3 +51,13 @@ Debug will be activated by starting Node-RED with debug mode:
     * flex:connector
     * flex:server
  * modbus-serial
+
+## Windows
+
+on CMD:
+
+SET DEBUG=contribModbus*
+
+on PowerShell:
+
+$env:DEBUG = "contribModbus*"
