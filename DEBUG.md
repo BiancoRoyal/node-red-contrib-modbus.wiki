@@ -56,7 +56,7 @@ Debug will be activated by starting Node-RED with debug mode:
 
 on CMD:
 
-SET DEBUG=contribModbus*
+set DEBUG=contribModbus*
 
 on PowerShell:
 
