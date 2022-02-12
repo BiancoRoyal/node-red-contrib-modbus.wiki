@@ -21,3 +21,7 @@ In our example here, it has to be register 37 for variable "bOperationActive". I
 # IO Config
 
 <img width="683" alt="image" src="https://user-images.githubusercontent.com/4369867/153716142-a6d0f465-8f81-452b-80c9-6240aa9c868e.png">
+
+# Flow example
+
+<img width="1078" alt="image" src="https://user-images.githubusercontent.com/4369867/153717304-a9ae916b-7464-46a2-a15e-cf3ffb3578a7.png">
