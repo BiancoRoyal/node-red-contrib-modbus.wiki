@@ -30,6 +30,8 @@ You can find this flow in the Node-red flow examples. It takes an input CSV file
 
 <img width="683" alt="image" src="https://user-images.githubusercontent.com/4369867/153716142-a6d0f465-8f81-452b-80c9-6240aa9c868e.png">
 
+The file location is based on a Windows system. When running Node-red in a docker image you might want to put the sdm630.CSV / JSON files in a folder like /usr/src/node-red ore something.
+
 # Flow example
 
 <img width="1078" alt="image" src="https://user-images.githubusercontent.com/4369867/153717304-a9ae916b-7464-46a2-a15e-cf3ffb3578a7.png">
