@@ -13,7 +13,8 @@ In our example here, it has to be register 37 for variable "bOperationActive". I
 
 <img width="1216" alt="image" src="https://user-images.githubusercontent.com/4369867/153716168-aa4552e8-2c06-435c-825c-bd3ef4acd0cc.png">
 
-You can find this flow in the Node-red flow examples. It takes an input CSV file and converts it to a JSON representation. (I had to make a small change to the "Filter named Register" node to make it work:
+You can find this flow in the Node-red flow examples. It takes an input CSV file and converts it to a JSON representation.<br>
+I had to make a small change to the "Filter named Register" node to make it work:
 
 ```javascript
 if(msg.payload.col4 !== undefined && msg.payload.col4.indexOf('//') === -1) {
