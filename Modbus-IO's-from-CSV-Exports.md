@@ -15,11 +15,11 @@ In our example here, it has to be register 37 for variable "bOperationActive". I
 
 You can find this flow in the Node-red flow examples. It takes an input CSV file and converts it to a JSON representation. (I had to make a small change to the "Filter named Register" node to make it work:
 
-`if(msg.payload.col4 !== undefined && msg.payload.col4.indexOf('//') === -1) {
-    var varName = msg.payload.col4;
-    var varAddress = msg.payload.col3;
-    msg.payload = { 'name': varName, 'valueAddress': varAddress };
-    return msg;
+`if(msg.payload.col4 !== undefined && msg.payload.col4.indexOf('//') === -1) {<br/>
+    var varName = msg.payload.col4;<br/>
+    var varAddress = msg.payload.col3;<br/>
+    msg.payload = { 'name': varName, 'valueAddress': varAddress };<br/>
+    return msg;<br/>
 }`
 
 
