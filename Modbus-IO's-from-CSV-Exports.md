@@ -68,4 +68,4 @@ The file location is based on a Windows system. When running Node-red in a docke
 # Flow example
 
 <img width="1078" alt="image" src="https://user-images.githubusercontent.com/4369867/153717304-a9ae916b-7464-46a2-a15e-cf3ffb3578a7.png"><br>
-You can find this flow in the Node-red flow examples.
+You can find this flow in the Node-red flow examples, but I'm afraid it's not working anymore.
