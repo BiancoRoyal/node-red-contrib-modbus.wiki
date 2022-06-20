@@ -13,7 +13,7 @@ In our example here, variable "bOperationActive" is expected to be in register 3
 
 # IO CSV convert to JSON
 
-Befor you can make use of this feature you need to create a JSON file from the CSV file you got from CODESYS:<br>
+Before you can make use of this feature you need to create a JSON file from the CSV file you got from CODESYS:<br>
 
 <img width="1216" alt="image" src="https://user-images.githubusercontent.com/4369867/153716168-aa4552e8-2c06-435c-825c-bd3ef4acd0cc.png">
 
