@@ -1,15 +1,6 @@
 # Basics
 
 Modbus IO works with CSV converts from Codesys CSV exports:<br>
-~~~
-Outputs;Modbus Input Registers;%QD30001;SDM 630 v2
-Outputs[30001];fPhaseLine1NeutralVolts;%QD30001;SDM 630 v2
-Outputs[30003];fPhaseLine2NeutralVolts;%QD30003;SDM 630 v2
-Outputs[30005];fPhaseLine3NeutralVolts;%QD30005;SDM 630 v2
-Outputs[30007];fPhase1Current;%QD30007;SDM 630 v2
-Outputs[30009];fPhase2Current;%QD30009;SDM 630 v2
-Outputs[30011];fPhase3Current;%QD30011;SDM 630 v2
-~~~
 
 By addressing the registers and using the names IO helps with large Modbus registers to check the register's place and name.<br>
 Modebus-response-filter node:
@@ -35,6 +26,32 @@ if(msg.payload.col4 !== undefined && msg.payload.col4.indexOf('//') === -1) {
     return msg;
 }
 ```
+This basically converts this:<br>
+~~~
+Outputs;Modbus Input Registers;%QD30001;SDM 630 v2
+Outputs[30001];fPhaseLine1NeutralVolts;%QD30001;SDM 630 v2
+Outputs[30003];fPhaseLine2NeutralVolts;%QD30003;SDM 630 v2
+Outputs[30005];fPhaseLine3NeutralVolts;%QD30005;SDM 630 v2
+Outputs[30007];fPhase1Current;%QD30007;SDM 630 v2
+Outputs[30009];fPhase2Current;%QD30009;SDM 630 v2
+Outputs[30011];fPhase3Current;%QD30011;SDM 630 v2
+~~~
+to this:<br>
+~~~JSON
+{"name":"SDM 630 v2","valueAddress":"%QD30001"}
+{"name":"SDM 630 v2","valueAddress":"%QD30003"}
+{"name":"SDM 630 v2","valueAddress":"%QD30005"}
+{"name":"SDM 630 v2","valueAddress":"%QD30007"}
+{"name":"SDM 630 v2","valueAddress":"%QD30009"}
+{"name":"SDM 630 v2","valueAddress":"%QD30011"}
+{"name":"fPhaseLine1NeutralVolts","valueAddress":"%QD30001"}
+{"name":"fPhaseLine2NeutralVolts","valueAddress":"%QD30003"}
+{"name":"fPhaseLine3NeutralVolts","valueAddress":"%QD30005"}
+{"name":"fPhase1Current","valueAddress":"%QD30007"}
+{"name":"fPhase2Current","valueAddress":"%QD30009"}
+{"name":"fPhase3Current","valueAddress":"%QD30011"}
+~~~
+
 
 # IO Registers from CSV/JSON
 
