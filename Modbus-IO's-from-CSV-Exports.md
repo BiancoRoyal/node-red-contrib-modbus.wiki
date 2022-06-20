@@ -19,7 +19,7 @@ I had to make a small change to the "Filter named Register" node to make it work
 
 ```javascript
 if(msg.payload.col4 !== undefined && msg.payload.col4.indexOf('//') === -1) {
-    var varName = msg.payload.col4;
+    var varName = msg.payload.col2;
     var varAddress = msg.payload.col3;
     msg.payload = { 'name': varName, 'valueAddress': varAddress };
     return msg;
