@@ -7,7 +7,7 @@ Modebus-response-filter node:
 
 <img width="503" alt="image" src="https://user-images.githubusercontent.com/4369867/153717181-c7524edd-cb5a-4628-a1ad-69ff882ba08b.png">
 
-In our example here, it has to be register 37 for variable "bOperationActive". If the register number of "bOperationActive" changes after a new convert of CSV your export to JSON, then it will fail and inform you about that mistake.
+In our example here, variable "bOperationActive" is expected to be in register 37. If the register number of "bOperationActive" changes after a new convert of CSV your export to JSON, then it may not be in that register anymore. The node will fail and inform you about that mistake.
 
 <img width="309" alt="image" src="https://user-images.githubusercontent.com/4369867/153717276-3b1c15f5-846b-4cc8-9de5-8b60dfd39e05.png">
 
