@@ -64,6 +64,17 @@ to this:<br>
 
 The file location is based on a Windows system. When running Node-red in a docker image you might want to put the sdm630.CSV and JSON files in a folder like /usr/src/node-red ore something.
 
+The IO-Config calcualtes the offsets from the variable prefixes like this:
+
+~~~
+{"payload":[
+{"register":"MB-OUTPUTS","name":"fPhaseLine1NeutralVolts","addressStart":30001,"addressOffset":2,"addressOffsetIO":0,"addressStartIO":30001,"registerAddress":30001,"coilStart":0,"bitAddress":null,"Bit":0,"bits":32,"dataType":"Float","type":"output"},
+{"register":"MB-OUTPUTS","name":"fPhaseLine2NeutralVolts","addressStart":30003,"addressOffset":2,"addressOffsetIO":0,"addressStartIO":30003,"registerAddress":30003,"coilStart":0,"bitAddress":null,"Bit":0,"bits":32,"dataType":"Float","type":"output"},
+{"register":"MB-OUTPUTS","name":"fPhaseLine3NeutralVolts","addressStart":30005,"addressOffset":2,"addressOffsetIO":0,"addressStartIO":30005,"registerAddress":30005,"coilStart":0,"bitAddress":null,"Bit":0,"bits":32,"dataType":"Float","type":"output"},
+{"register":"MB-OUTPUTS","name":"fPhase1Current","addressStart":30007,"addressOffset":2,"addressOffsetIO":0,"addressStartIO":30007,"registerAddress":30007,"coilStart":0,"bitAddress":null,"Bit":0,"bits":32,"dataType":"Float","type":"output...
+]
+~~~
+
 # Flow example
 
 <img width="1078" alt="image" src="https://user-images.githubusercontent.com/4369867/153717304-a9ae916b-7464-46a2-a15e-cf3ffb3578a7.png"><br>
