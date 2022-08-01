@@ -26,9 +26,9 @@ We want to get the variable name as name and the register name as valueAddress.
 Maybe you have to make a small change to the "Filter named Register" node to make it work for you CSV output:
 
 ```javascript
-if(msg.payload.col1 !== undefined && msg.payload.col1.indexOf('//') === -1) {
-    var varName = msg.payload.col1;
-    var varAddress = msg.payload.col2;
+if(msg.payload.col2 !== undefined && msg.payload.col2.indexOf('//') === -1) {
+    var varName = msg.payload.col2;
+    var varAddress = msg.payload.col3;
     msg.payload = { 'name': varName, 'valueAddress': varAddress };
     return msg;
 }
