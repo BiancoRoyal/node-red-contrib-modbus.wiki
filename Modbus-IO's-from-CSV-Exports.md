@@ -40,12 +40,6 @@ Outputs[30011];fPhase3Current;%QD30011;SDM 630 v2
 ~~~
 to this:<br>
 ~~~JSON
-{"name":"SDM 630 v2","valueAddress":"%QD30001"}
-{"name":"SDM 630 v2","valueAddress":"%QD30003"}
-{"name":"SDM 630 v2","valueAddress":"%QD30005"}
-{"name":"SDM 630 v2","valueAddress":"%QD30007"}
-{"name":"SDM 630 v2","valueAddress":"%QD30009"}
-{"name":"SDM 630 v2","valueAddress":"%QD30011"}
 {"name":"fPhaseLine1NeutralVolts","valueAddress":"%QD30001"}
 {"name":"fPhaseLine2NeutralVolts","valueAddress":"%QD30003"}
 {"name":"fPhaseLine3NeutralVolts","valueAddress":"%QD30005"}
