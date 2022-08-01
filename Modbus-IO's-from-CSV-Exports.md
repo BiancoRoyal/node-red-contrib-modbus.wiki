@@ -18,12 +18,17 @@ Before you can make use of this feature you need to create a JSON file from the 
 <img width="1216" alt="image" src="https://user-images.githubusercontent.com/4369867/153716168-aa4552e8-2c06-435c-825c-bd3ef4acd0cc.png">
 
 You can find this flow in the Node-red flow examples. It takes an input CSV file and converts it to a JSON representation.<br>
-I had to make a small change to the "Filter named Register" node to make it work:
+
+We want to get the variable name as name and the register name as valueAddress.
+
+<img width="307" alt="image" src="https://user-images.githubusercontent.com/4369867/182107790-68ba7e43-7f28-4331-bb86-52321a786e03.png">
+
+Maybe you have to make a small change to the "Filter named Register" node to make it work for you CSV output:
 
 ```javascript
-if(msg.payload.col4 !== undefined && msg.payload.col4.indexOf('//') === -1) {
-    var varName = msg.payload.col2;
-    var varAddress = msg.payload.col3;
+if(msg.payload.col1 !== undefined && msg.payload.col1.indexOf('//') === -1) {
+    var varName = msg.payload.col1;
+    var varAddress = msg.payload.col2;
     msg.payload = { 'name': varName, 'valueAddress': varAddress };
     return msg;
 }
