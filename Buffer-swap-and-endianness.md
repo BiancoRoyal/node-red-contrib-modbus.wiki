@@ -8,7 +8,7 @@ Use the second output _msg.payload.buffer_ object to convert the responding buff
 
 Tested with the JS Buffer to extract and swap the buffer as you need your data.
 
-<pre>
+```json
 [
     {
         "id": "18ea8042.ed0f2",
@@ -131,4 +131,4 @@ Tested with the JS Buffer to extract and swap the buffer as you need your data.
         "wires": []
     }
 ]
-</pre>
+```
